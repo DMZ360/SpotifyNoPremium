@@ -93,8 +93,6 @@ div:has(> [data-testid="home-ad-video-asset"]) {
 }
 
 /* Alternativa: ocultar bloques que contienen enlaces publicitarios */
-div:has(a[aria-label*="Advertisement"]),
-div:has(a[aria-label*="Publicidad"]),
-div:has(a[href*="doubleclick.net"]) {
+div:has(a[aria-label*="Advertisement"]) {
     display: none !important;
 }
