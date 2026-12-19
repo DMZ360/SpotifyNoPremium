@@ -87,10 +87,6 @@ svg.main-userWidget-notificationDot {
     display: none !important;
 }
 
-/* =================================
-   BLOQUEO DE ANUNCIOS SPOTIFY HOME
-   ================================= */
-
 /* Ocultar publicidad de la página de inicio */
 div:has(> [data-testid="home-ad-video-asset"]) {
     display: none !important;
