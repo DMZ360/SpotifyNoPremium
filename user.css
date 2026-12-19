@@ -91,24 +91,14 @@ svg.main-userWidget-notificationDot {
    BLOQUEO DE ANUNCIOS SPOTIFY HOME
    ================================= */
 
-/* 1. Contenedor principal del anuncio */
+/* Ocultar publicidad de la página de inicio */
 div:has(> [data-testid="home-ad-video-asset"]) {
     display: none !important;
 }
 
-/* 2. Bloques que contienen enlaces publicitarios */
+/* Alternativa: ocultar bloques que contienen enlaces publicitarios */
 div:has(a[aria-label*="Advertisement"]),
-div:has(a[aria-label*="Publicidad"]) {
-    display: none !important;
-}
-
-/* 3. Enlaces de DoubleClick */
-a[href*="doubleclick.net"] {
-    display: none !important;
-}
-
-/* 4. Anuncios identificados por su etiqueta */
-a[aria-label*="Advertisement"],
-a[aria-label*="Publicidad"] {
+div:has(a[aria-label*="Publicidad"]),
+div:has(a[href*="doubleclick.net"]) {
     display: none !important;
 }
